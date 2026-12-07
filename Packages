@@ -1261,46 +1261,6 @@ Author: 82Flex
 Section: Tweaks
 Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
 Architecture: iphoneos-arm64
-Version: 1.1.2
-Installed-Size: 3868
-Depiction: https://havoc.app/depiction/panoramic
-SileoDepiction: https://havoc.app/package/panoramic/depiction.json
-Icon: https://apt.82flex.com/icons/6af95d6263c35564626b7271.png
-Filename: https://github.com/owngoal-dev/PanoramicView/releases/download/v1.1.2/com.82flex.panoramicview_1.1.2_iphoneos-arm64.deb
-Size: 744144
-MD5sum: 22b1840565c677bb92d7998c6cb11b72
-SHA1: 34bb4d455a9eb700f9810902d3addc1e255182f4
-SHA256: 908bffce003c99b270169a3f9416a0000a5e3220dede38ac9d0299d7d864c82d
-SHA512: 36b8b983deac0a001459079208d1513ffef0a698af8b41df86231a7c746ac5d8d2d73dcbf71067e47613b7c7727df43d92596a03eb58412355d6628f4156df71
-
-Package: com.82flex.panoramicview
-Name: PanoramicView
-Description: Two apps, full size, one swipe apart.
-Maintainer: 82Flex
-Author: 82Flex
-Section: Tweaks
-Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
-Architecture: iphoneos-arm64e
-Version: 1.1.2
-Installed-Size: 3868
-Depiction: https://havoc.app/depiction/panoramic
-SileoDepiction: https://havoc.app/package/panoramic/depiction.json
-Icon: https://apt.82flex.com/icons/6af95d6263c35564626b7271.png
-Filename: https://github.com/owngoal-dev/PanoramicView/releases/download/v1.1.2/com.82flex.panoramicview_1.1.2_iphoneos-arm64e.deb
-Size: 743304
-MD5sum: c3fe0e3185ee4f952a72b176ada85732
-SHA1: 2ccfafc510da550bd2444323b055c40da9003c0f
-SHA256: cfcac252ba19ec90a430ccb6bf8aba94a9053ce2463279634ce3d31948293e52
-SHA512: 08d43d18b585250500eb1f6b530ac59c6bfeb19a65ed5689a2054427c3bd6209a07536a15c672cc0ce2311d87f60567f38f2b965eb06563bdbb6ae898be8096e
-
-Package: com.82flex.panoramicview
-Name: PanoramicView
-Description: Two apps, full size, one swipe apart.
-Maintainer: 82Flex
-Author: 82Flex
-Section: Tweaks
-Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
-Architecture: iphoneos-arm64
 Version: 1.1.5
 Installed-Size: 4080
 Depiction: https://havoc.app/depiction/panoramic
@@ -1372,6 +1332,46 @@ MD5sum: 0275b679c39ea5ec7ecf54a987b9382e
 SHA1: dc1f40af34a07042d35e7e63dd1531d6eb541f95
 SHA256: 4b47958fd766dc5ae9247424d684e6d871e12a3aae36c303914ca2ad26b6dfb5
 SHA512: 2e300975d25797543ae63e1424d766e4b9443058fa5eda62c8f5f76310066166359e84545776218840fc219d33818a1a5852e609cd0beaa57e5c1b8d85308bfb
+
+Package: com.82flex.panoramicview
+Name: PanoramicView
+Description: Two apps, full size, one swipe apart.
+Maintainer: 82Flex
+Author: 82Flex
+Section: Tweaks
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Architecture: iphoneos-arm64
+Version: 1.2.5
+Installed-Size: 4668
+Depiction: https://havoc.app/depiction/panoramic
+SileoDepiction: https://havoc.app/package/panoramic/depiction.json
+Icon: https://apt.82flex.com/icons/6af95d6263c35564626b7271.png
+Filename: https://github.com/owngoal-dev/PanoramicView/releases/download/v1.2.5/com.82flex.panoramicview_1.2.5_iphoneos-arm64.deb
+Size: 950152
+MD5sum: ccbf3bd803b3cd89aff0bb2d5b6c996b
+SHA1: 785192c3b72846c6650e932a57e4f546d9fead51
+SHA256: 3535751d049ddb18d94d4149e3f9acb7a844991e43db269451652dd82e77f919
+SHA512: b21012ceb6af17ce68fa940666c14a8252b15b91ea4dd0753b550e7c15ccfdb9bfd7735cf950c1228df487e3e6cc2a20d99b130ddde28070d4e358d2d750f120
+
+Package: com.82flex.panoramicview
+Name: PanoramicView
+Description: Two apps, full size, one swipe apart.
+Maintainer: 82Flex
+Author: 82Flex
+Section: Tweaks
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Architecture: iphoneos-arm64e
+Version: 1.2.5
+Installed-Size: 4648
+Depiction: https://havoc.app/depiction/panoramic
+SileoDepiction: https://havoc.app/package/panoramic/depiction.json
+Icon: https://apt.82flex.com/icons/6af95d6263c35564626b7271.png
+Filename: https://github.com/owngoal-dev/PanoramicView/releases/download/v1.2.5/com.82flex.panoramicview_1.2.5_iphoneos-arm64e.deb
+Size: 949160
+MD5sum: a9381870c974df2be712ea7e5b19a29b
+SHA1: a6f500e8aadebca7b46e62832a0c731a11abe077
+SHA256: c73fb76e8b38e1b3de96db0447182e64e38115d68ea2821f2b4e1a24056bc908
+SHA512: 1cc8e5dc67707d558395602a6e70750a5d2b8133e24d5c32bb6868ec48dad1da303ef890d8ebedfea8923ed4d2bddd7cffcadc732b767f309b4a542cec8bcb45
 
 Package: com.82flex.removewidgetbg
 Name: Remove Widget Background
