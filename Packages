@@ -1373,6 +1373,46 @@ SHA1: a6f500e8aadebca7b46e62832a0c731a11abe077
 SHA256: c73fb76e8b38e1b3de96db0447182e64e38115d68ea2821f2b4e1a24056bc908
 SHA512: 1cc8e5dc67707d558395602a6e70750a5d2b8133e24d5c32bb6868ec48dad1da303ef890d8ebedfea8923ed4d2bddd7cffcadc732b767f309b4a542cec8bcb45
 
+Package: com.82flex.panoramicview
+Name: PanoramicView
+Description: Two apps, full size, one swipe apart.
+Maintainer: 82Flex
+Author: 82Flex
+Section: Tweaks
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Architecture: iphoneos-arm64
+Version: 1.2.7
+Installed-Size: 4840
+Depiction: https://havoc.app/depiction/panoramic
+SileoDepiction: https://havoc.app/package/panoramic/depiction.json
+Icon: https://apt.82flex.com/icons/6af95d6263c35564626b7271.png
+Filename: https://github.com/owngoal-dev/PanoramicView/releases/download/v1.2.7/com.82flex.panoramicview_1.2.7_iphoneos-arm64.deb
+Size: 992636
+MD5sum: 9d49a0a16c5e998bdeeb380d0b107a6b
+SHA1: f96a5d79fd60a5309ece2ba7ca74acb8ee604f77
+SHA256: eb4eef916b56f27c199eec13aba431d822be86755e73fed5e970105ae4086a8b
+SHA512: 81a0354a31b31fbaa017f1bf3d14ebcc951d763cd3915baa604104e7c0108626ac6d5cc9069c3f5fc7901fc0359370c509e91cb921e3348c6532f7a083bed6d7
+
+Package: com.82flex.panoramicview
+Name: PanoramicView
+Description: Two apps, full size, one swipe apart.
+Maintainer: 82Flex
+Author: 82Flex
+Section: Tweaks
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Architecture: iphoneos-arm64e
+Version: 1.2.7
+Installed-Size: 4840
+Depiction: https://havoc.app/depiction/panoramic
+SileoDepiction: https://havoc.app/package/panoramic/depiction.json
+Icon: https://apt.82flex.com/icons/6af95d6263c35564626b7271.png
+Filename: https://github.com/owngoal-dev/PanoramicView/releases/download/v1.2.7/com.82flex.panoramicview_1.2.7_iphoneos-arm64e.deb
+Size: 991936
+MD5sum: ceafcddb3a29e43b90b244aea1190afa
+SHA1: 46f1db6c432903cc6b1d243efc41354277906058
+SHA256: 7e8cf2919c8837679775d51537060e7c6e2442c8fe152af8e4994da636edc4d5
+SHA512: e9cd8356747ca1bf1cc5de035166ac420f68f27e6f6f2d3fbf72c8ddc5cefe579086104f9048b08beacc75c13635ba20b90ee2f75893ee2acb806e341753a4fc
+
 Package: com.82flex.removewidgetbg
 Name: Remove Widget Background
 Description: Remove the background of the widgets on the home screen.
@@ -3825,6 +3865,66 @@ MD5sum: bf8c6784470d2cf7bac07f36c95897b2
 SHA1: 54c72c9c36854cb0126ac8144b55a1b2fa27291f
 SHA256: d96f8d0c510a6f66099780c7d8853fff70756a75aaaf719df21203fc38c50c3e
 SHA512: 1b97a8b51b5b3c48ffeaa29db7be43e7465631f16810fa63c2e4f215a55d6fdade76599ba7c1beeb55b9eb2282d7e035f8748d63a2055e569af43d48b8d884fd
+
+Package: wiki.qaq.trapp.jb
+Name: TrollRecorder JB
+Section: Applications
+Depends: firmware (>= 15.0), mobilesubstrate, com.opa334.libsandy
+Author: Lessica <82flex@gmail.com>
+Maintainer: Lessica <82flex@gmail.com>
+Description: Record your phone calls like never before.
+Architecture: iphoneos-arm
+Version: 4.8-3683
+Installed-Size: 61808
+Depiction: https://havoc.app/depiction/trollrecorderjb
+SileoDepiction: https://havoc.app/package/trollrecorderjb/depiction.json
+Icon: https://apt.82flex.com/icons/6669b3d5f0419252d3535a28.png
+Filename: https://github.com/owngoal-dev/TrollRecorder/releases/download/v4.8-3683/wiki.qaq.trapp.jb_4.8-3683_iphoneos-arm.deb
+Size: 15288114
+MD5sum: 660d2e05e11098d8369fd3fafb8b1b14
+SHA1: c499905ded2754142a503d4c2fe7472f827acae8
+SHA256: c77f746aa845efa976c58f376fa1ede7d8efd6f776fc7aec4defb69248d12f2d
+SHA512: dc4ebe29e0fb52e401729201714f837615c1ab2b5bc94f79a3e46309a1e3d54da9f6d132f87566c80a997cfcb41812af045b5e9c80d4c2381dcd53e5c2c1490b
+
+Package: wiki.qaq.trapp.jb
+Name: TrollRecorder JB
+Section: Applications
+Depends: firmware (>= 15.0), mobilesubstrate, com.opa334.libsandy
+Author: Lessica <82flex@gmail.com>
+Maintainer: Lessica <82flex@gmail.com>
+Description: Record your phone calls like never before.
+Architecture: iphoneos-arm64
+Version: 4.8-3683
+Installed-Size: 61812
+Depiction: https://havoc.app/depiction/trollrecorderjb
+SileoDepiction: https://havoc.app/package/trollrecorderjb/depiction.json
+Icon: https://apt.82flex.com/icons/6669b3d5f0419252d3535a28.png
+Filename: https://github.com/owngoal-dev/TrollRecorder/releases/download/v4.8-3683/wiki.qaq.trapp.jb_4.8-3683_iphoneos-arm64.deb
+Size: 15288914
+MD5sum: 6fc3135b2dd927772171af7a78337ab8
+SHA1: 4ead38b6d33dac121addea491fb3c480603885cd
+SHA256: bcb551f198ba89c346d01d1934f3ea14f489bd6d9b72eb054e0b5c5e4ada4434
+SHA512: 1e5a22bdcbacbbb2801fbb3db3ce7cf5c43a82535ec8d19649f0bd49f4dffc2006f31f04497c3edb8f865fc94a96c128c543d57db5a9cea07dde08e7c75e09a4
+
+Package: wiki.qaq.trapp.jb
+Name: TrollRecorder JB
+Section: Applications
+Depends: firmware (>= 15.0), mobilesubstrate, com.opa334.libsandy
+Author: Lessica <82flex@gmail.com>
+Maintainer: Lessica <82flex@gmail.com>
+Description: Record your phone calls like never before.
+Architecture: iphoneos-arm64e
+Version: 4.8-3683
+Installed-Size: 61808
+Depiction: https://havoc.app/depiction/trollrecorderjb
+SileoDepiction: https://havoc.app/package/trollrecorderjb/depiction.json
+Icon: https://apt.82flex.com/icons/6669b3d5f0419252d3535a28.png
+Filename: https://github.com/owngoal-dev/TrollRecorder/releases/download/v4.8-3683/wiki.qaq.trapp.jb_4.8-3683_iphoneos-arm64e.deb
+Size: 15290118
+MD5sum: c403d8b084d29696294c0073866975ab
+SHA1: cec4d4ef6e619193c0f3a24b9b72a67913b8386e
+SHA256: 09e8f5b9f863577570180981c2ef315c19def68a367f1ded887625b41b990741
+SHA512: d4084b8bba15a29d7f40ff2e4b94dd4a7fece87b0d5ff42c66f956471660d2f0e5e3975bf0a939943077fb4399f350f629b6d359a615495dc501f0fc66991954
 
 Package: wiki.qaq.writenow
 Name: Write Now
